@@ -100,6 +100,21 @@ ws2026:
     note: |
       If you are interested in robotics, please enroll in the "Robotics Interest Group" on ISIS to receive notifications.
 
+ss2026:
+  - name: "Multi-Robot Systems Project"
+    time: We, 1-3pm (meeting)
+    credits: 9
+    moses: https://moseskonto.tu-berlin.de/moses/modultransfersystem/bolognamodule/beschreibung/anzeigen.html?nummer=41244&version=1
+    isis: https://isis.tu-berlin.de/course/view.php?id=47800
+    note: |
+      A project course in which students (alone or in small groups) work on projects related to research in our research group.
+
+  - name: "Other Robotics Courses"
+    isis: https://isis.tu-berlin.de/course/view.php?id=33668
+    note: |
+      If you are interested in robotics, please enroll in the "Robotics Interest Group" on ISIS to receive notifications.
+
+
 ws2025:
   - name: "Flying Robots"
     time: Fr, 10:15am-1:45pm (hours of practical parts vary; practicum)

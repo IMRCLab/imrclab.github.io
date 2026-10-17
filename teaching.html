@@ -36,7 +36,13 @@ title: IMRC Teaching
 </div>
 
 <div class="container">
-    We do not offer any classes this term. If you are interested in robotics, please join the interest group.
+    <div class="tile is-ancestor is-flex-wrap">
+
+        {% for course in site.data.teaching.ss2026 %}
+            {% include course.html %}
+        {%- endfor %}
+
+    </div>
 </div>
 
 <div class="section-heading">
